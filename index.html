@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToolsyLab - All-in-One Free Online Tools Platform</title>
+    <meta name="description" content="ToolsyLab offers a wide range of free online tools including calculators, student utilities, text formatters, image tools, and security generators. Fast, free, and mobile-friendly.">
+    <!-- Tailwind CSS CDN for Modern & Responsive Design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Responsive Ad Container to prevent breaking layout on mobile and desktop */
+        .ad-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            padding: 0.5rem;
+            background: #ffffff;
+            border-radius: 0.75rem;
+            border: 1px dashed #cbd5e1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen selection:bg-indigo-600 selection:text-white">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <div class="flex items-center space-x-2">
+                <a href="index.html" class="flex items-center space-x-2.5 group">
+                    <div class="bg-indigo-600 text-white font-bold text-lg w-10 h-10 rounded-xl flex items-center justify-center shadow-md shadow-indigo-200 group-hover:scale-105 transition">TL</div>
+                    <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900">Toolsy<span class="text-indigo-600">Lab</span></span>
+                </a>
+            </div>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600">
+                <a href="index.html" class="text-indigo-600 font-semibold transition">Home</a>
+                <a href="#categories" class="hover:text-indigo-600 transition">Categories</a>
+                <a href="#popular-tools" class="hover:text-indigo-600 transition">Popular Tools</a>
+                <a href="about.html" class="hover:text-indigo-600 transition">About</a>
+            </nav>
+
+            <!-- Action Button -->
+            <div class="flex items-center space-x-3">
+                <a href="#categories" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shadow-md shadow-indigo-200 transition">Explore Tools</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Adsterra Header Banner Integration Area -->
+    <div class="max-w-7xl mx-auto px-4 w-full">
+        <div class="ad-container">
+            <span class="text-xs text-slate-400 font-medium">Advertisement Space (Responsive Banner)</span>
+        </div>
+    </div>
+
+    <!-- Hero Section with Search -->
+    <section class="bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 text-white py-16 sm:py-24 px-4 sm:px-6 lg:px-8 text-center relative overflow-hidden">
+        <div class="max-w-3xl mx-auto relative z-10">
+            <span class="inline-block bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-full mb-6">
+                ✨ 100% Free • No Installation Required
+            </span>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                All-in-One Free Online Tools Platform
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 mb-10 max-w-2xl mx-auto">
+                Access calculators, text editors, universal language translators, and security utilities instantly from any device.
+            </p>
+            <!-- Live Search Bar -->
+            <div class="relative max-w-xl mx-auto">
+                <input type="text" id="toolSearch" placeholder="Search tools (e.g., Translator, Calculator, Password)..." class="w-full px-5 py-4 pl-5 pr-28 rounded-2xl text-slate-900 shadow-xl focus:outline-none focus:ring-4 focus:ring-indigo-500/50 text-sm sm:text-base border border-transparent">
+                <button class="absolute right-2 top-2 bottom-2 bg-indigo-600 hover:bg-indigo-700 text-white px-5 rounded-xl font-medium transition text-sm shadow-md">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Categories Section -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 w-full" id="categories">
+        <div class="text-center mb-10 sm:mb-14">
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Explore Tool Categories</h2>
+            <p class="text-slate-500 mt-2 text-sm sm:text-base">Choose a category to find the exact utility you need instantly.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="popular-tools">
+            <!-- Category Card 1 -->
+            <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-indigo-200 transition-all duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-5 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-inner">🧮</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Calculator Tools</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Age, BMI, Percentage, EMI & Scientific calculators for daily use.</p>
+                </div>
+                <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform">Use Tools &rarr;</a>
+            </div>
+
+            <!-- Category Card 2 -->
+            <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-indigo-200 transition-all duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-5 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-inner">📝</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Text & Language Tools</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Word count, character count, text formatters & universal language translator.</p>
+                </div>
+                <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform">Use Tools &rarr;</a>
+            </div>
+
+            <!-- Category Card 3 -->
+            <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-indigo-200 transition-all duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-5 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-inner">🔄</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Converter Tools</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Length, weight, temperature, and unit converters with precise results.</p>
+                </div>
+                <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform">Use Tools &rarr;</a>
+            </div>
+
+            <!-- Category Card 4 -->
+            <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-indigo-200 transition-all duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-5 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-inner">🔐</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Security Tools</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Secure password generator, strength checker & UUID generation.</p>
+                </div>
+                <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform">Use Tools &rarr;</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Adsterra Footer Banner Integration Area -->
+    <div class="max-w-7xl mx-auto px-4 w-full">
+        <div class="ad-container">
+            <span class="text-xs text-slate-400 font-medium">Advertisement Space (Responsive Banner)</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-auto py-8 text-center text-slate-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 ToolsyLab. All rights reserved.</p>
+            <div class="flex space-x-6 text-xs sm:text-sm">
+                <a href="#" class="hover:text-indigo-600 transition">Privacy Policy</a>
+                <a href="#" class="hover:text-indigo-600 transition">Terms of Use</a>
+                <a href="#" class="hover:text-indigo-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+  </html>
